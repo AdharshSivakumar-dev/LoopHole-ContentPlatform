@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+backend/venv/
+.env
+frontend/.env
+backend/.env
+
+# Build artifacts
+frontend/dist/
+backend/build/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Database
+backend/*.db
+backend/*.sqlite3
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+backend/logs/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo

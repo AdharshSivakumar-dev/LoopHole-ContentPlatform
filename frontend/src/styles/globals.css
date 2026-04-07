@@ -1,0 +1,112 @@
+:root {
+  --color-primary:     #f5f5f7;
+  --color-accent:      #6366f1;
+  --color-accent-dim:  rgba(99, 102, 241, 0.15);
+  --color-accent-light:#818cf8;
+  --color-bg:          #000000;
+  --color-surface:     #1c1c1e;
+  --color-surface-2:   #2c2c2e;
+  --color-surface-hover: #3a3a3c;
+  --color-text:        #f5f5f7;
+  --color-text-muted:  #8e8e93;
+  --color-text-faint:  #636366;
+  --color-border:      #38383a;
+  --color-border-hover:#48484a;
+  --color-success:     #32D74B;
+  --color-danger:      #FF453A;
+  --color-warning:     #FF9F0A;
+  --color-gold:        #FFD60A;
+  --radius-sm:         8px;
+  --radius-md:         12px;
+  --radius-lg:         16px;
+  --radius-pill:       32px;
+  --shadow-sm:         0 1px 4px rgba(0,0,0,0.6);
+  --shadow-md:         0 4px 12px rgba(0,0,0,0.8);
+  --shadow-lg:         0 12px 40px rgba(0,0,0,0.9);
+  --shadow-accent:     0 8px 24px rgba(108, 99, 255, 0.3);
+  --transition:        0.2s ease-in-out;
+  --transition-slow:   0.4s cubic-bezier(0.2, 0.8, 0.2, 1);
+  --font:              'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { 
+  font-family: var(--font); 
+  background: var(--color-bg);
+  color: var(--color-text); 
+  line-height: 1.6; 
+  -webkit-font-smoothing: antialiased;
+}
+a { text-decoration: none; color: inherit; }
+input, textarea, select {
+  font-family: var(--font);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  padding: 12px 16px;
+  font-size: 15px;
+  width: 100%;
+  transition: all var(--transition);
+  background: var(--color-surface);
+  color: var(--color-text);
+}
+input:focus, textarea:focus, select:focus {
+  outline: none;
+  border-color: var(--color-accent);
+  background: var(--color-surface-hover);
+}
+input::placeholder, textarea::placeholder {
+  color: var(--color-text-muted);
+}
+
+.badge {
+  padding: 4px 10px;
+  border-radius: var(--radius-pill);
+  font-size: 12px;
+  font-weight: 600;
+  display: inline-block;
+  line-height: normal;
+  backdrop-filter: blur(8px);
+  border: 1px solid transparent;
+}
+
+.badge-creator {
+  background: rgba(108, 99, 255, 0.15);
+  color: var(--color-accent);
+  border-color: rgba(108, 99, 255, 0.2);
+}
+
+.badge-subscriber {
+  background: rgba(255, 255, 255, 0.1);
+  color: var(--color-text);
+  border-color: rgba(255, 255, 255, 0.15);
+}
+
+.badge-active {
+  background: rgba(50, 215, 75, 0.15);
+  color: var(--color-success);
+  border-color: rgba(50, 215, 75, 0.2);
+}
+
+.badge-expired {
+  background: rgba(134, 134, 139, 0.15);
+  color: var(--color-text-muted);
+  border-color: rgba(134, 134, 139, 0.2);
+}
+
+.badge-cancelled {
+  background: rgba(255, 69, 58, 0.15);
+  color: var(--color-danger);
+  border-color: rgba(255, 69, 58, 0.2);
+}
+
+.badge-gold {
+  background: rgba(255, 214, 10, 0.15);
+  color: var(--color-gold);
+  border-color: rgba(255, 214, 10, 0.2);
+}
+
+.badge-green {
+  background: rgba(50, 215, 75, 0.15);
+  color: var(--color-success);
+  border-color: rgba(50, 215, 75, 0.2);
+}
